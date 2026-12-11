@@ -24,7 +24,7 @@ certbot_dns_cpanel:cpanel_url = https://cpanel.example.com:2083
 certbot_dns_cpanel:cpanel_username = user
 
 # The cPanel password
-certbot_dns_cpanel:cpanel_password = hunter2
+certbot_dns_cpanel:cpanel_password = EXAMPLE_REPLACE_LOCALLY
 ```
 
 ## Example
